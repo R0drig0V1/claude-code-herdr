@@ -8,8 +8,8 @@ requires-python = ">=3.9"
 
 [dependency-groups]
 dev = [
-    "ruff==0.17.3",
-    "lizard==1.24.3",
+    "ruff==0.17.6",
+    "lizard==1.26.1",
 ]
 
 [tool.uv]
